@@ -11,3 +11,9 @@
 * DIY-friendliness
   * Ease of acquiring parts
   * Low number of tools needed for construction
+
+
+Honeywell HF-910 CR box w/ 4 MERV13 CADR estimates
+high: 669 cfm
+medium: 567 cfm
+low: 472 cfm
